@@ -23,6 +23,7 @@
         "spryker/elastica": "*",
         "spryker/event": "*",
         "spryker/propel": "*",
+        "spryker/search-elasticsearch": "*",
         "spryker/testify": "*",
         "spryker/url": "*"
     },
@@ -30,6 +31,7 @@
         "spryker/config": "If you want to use config.",
         "spryker/elastica": "If you want to use Elastica plugins.",
         "spryker/event": "If you want to use Event plugins, minimum required version: 2.1.0",
+        "spryker/search-elasticsearch": "If you want to use search plugins.",
         "spryker/search-http": "If you want to use Search HTTP plugins (for Algolia ACP app).",
         "spryker/url": "If you want to use Url plugins, minimum required version: 3.3.0"
     },

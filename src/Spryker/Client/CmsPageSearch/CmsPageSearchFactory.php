@@ -12,6 +12,8 @@ use Spryker\Client\CmsPageSearch\Config\CmsPageSortConfigBuilder;
 use Spryker\Client\CmsPageSearch\Config\PaginationConfigBuilderInterface;
 use Spryker\Client\CmsPageSearch\Config\SortConfigBuilderInterface;
 use Spryker\Client\CmsPageSearch\Dependency\Client\CmsPageSearchToSearchBridgeInterface;
+use Spryker\Client\CmsPageSearch\ResultFormatter\CmsPageSearchResultFormatter;
+use Spryker\Client\CmsPageSearch\ResultFormatter\CmsPageSearchResultFormatterInterface;
 use Spryker\Client\CmsPageSearch\SearchQueryResolver\SearchQueryResolver;
 use Spryker\Client\CmsPageSearch\SearchQueryResolver\SearchQueryResolverInterface;
 use Spryker\Client\Kernel\AbstractFactory;
@@ -131,5 +133,13 @@ class CmsPageSearchFactory extends AbstractFactory
     public function getSearchResultCountPlugins(): array
     {
         return $this->getProvidedDependency(CmsPageSearchDependencyProvider::PLUGINS_SEARCH_RESULT_COUNT);
+    }
+
+    public function createCmsPageSearchResultFormatter(): CmsPageSearchResultFormatterInterface
+    {
+        return new CmsPageSearchResultFormatter(
+            $this->createSortConfigBuilder(),
+            $this->createPaginationConfigBuilder(),
+        );
     }
 }

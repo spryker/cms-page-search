@@ -12,6 +12,8 @@ use Generated\Shared\Transfer\SortSearchResultTransfer;
 use Spryker\Client\Search\Plugin\Elasticsearch\ResultFormatter\AbstractElasticsearchResultFormatterPlugin;
 
 /**
+ * @deprecated Use {@link \Spryker\Client\CmsPageSearch\Plugin\SearchElasticsearch\ResultFormatter\SortedCmsPageSearchResultFormatterPlugin} instead.
+ *
  * @method \Spryker\Client\CmsPageSearch\CmsPageSearchFactory getFactory()
  */
 class SortedCmsPageSearchResultFormatterPlugin extends AbstractElasticsearchResultFormatterPlugin

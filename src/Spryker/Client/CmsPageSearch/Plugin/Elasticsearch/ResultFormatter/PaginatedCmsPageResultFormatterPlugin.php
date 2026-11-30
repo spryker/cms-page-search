@@ -12,6 +12,8 @@ use Generated\Shared\Transfer\PaginationSearchResultTransfer;
 use Spryker\Client\Search\Plugin\Elasticsearch\ResultFormatter\AbstractElasticsearchResultFormatterPlugin;
 
 /**
+ * @deprecated Use {@link \Spryker\Client\CmsPageSearch\Plugin\SearchElasticsearch\ResultFormatter\PaginatedCmsPageResultFormatterPlugin} instead.
+ *
  * @method \Spryker\Client\CmsPageSearch\CmsPageSearchFactory getFactory()
  */
 class PaginatedCmsPageResultFormatterPlugin extends AbstractElasticsearchResultFormatterPlugin
